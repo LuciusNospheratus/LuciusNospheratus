@@ -19,3 +19,5 @@ Uso inteligência artificial para entregar resultado real: software, automação
 Claude · ChatGPT · Codex · n8n · Supabase · GitHub · Python
 
 📍 Astorga, PR, Brasil · Aberto a trabalho remoto em IA e automação
+
+📧 luciusnospheratus@gmail.com · 💬 WhatsApp +55 44 99774-1109
